@@ -1,0 +1,20 @@
+[project]
+name = "lightweb"
+version = "0.1.0"
+description = "An extremely fast Asynchronous Web Framework"
+authors = [{ name = "iyadmakrerougrass", email = "iyadmak1@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi>=0.136.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["lightweb"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+lightweb = "lightweb.main:main"
